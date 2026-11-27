@@ -1,19 +1,19 @@
-# Canteen Tracker Requirements
+# Canteen Tracker — Feature Spec
 
-## Feature
+## Goal
 
-Update `server.js`, keeping it zero-dependency, to add:
+Extend the zero-dependency Canteen Tracker app so users can track their total spend, filter expenses by category, and remove individual expenses.
 
-1. A live "Total Spend: ₹X" banner at the top.
-2. A category filter with All, Food, Beverage, and Stationery.
-3. A Delete button on each expense row that calls `DELETE /api/expenses/:id`.
-4. Server-side deletion that removes the matching expense from the in-memory array.
+## Requirements
 
-## Test and verify
+1. Display a live "Total Spend: ₹X" banner at the top of the page.
+2. Provide a category filter with options: All, Food, Beverage, and Stationery.
+3. Provide a Delete action on each expense row that removes the expense from both the UI and the server's in-memory state.
+4. Keep the application zero-dependency.
 
-1. Add unit tests in `server.test.js` covering `POST /api/expenses` and `DELETE /api/expenses/:id`.
-2. Start the server on port 3000.
-3. Open `http://localhost:3000` in the browser.
-4. Add "Vada Pav" for ₹30.
-5. Verify that the total spend updates.
-6. Delete "Vada Pav" and confirm that it is removed.
+## Acceptance Criteria
+
+1. Adding an expense (e.g., "Vada Pav" for ₹30 in Food) immediately updates the live "Total Spend: ₹X" banner.
+2. Selecting a category filters the displayed expense rows without losing data in other categories.
+3. Deleting "Vada Pav" removes it from the list, removes it from server state, and updates the total spend.
+4. Automated unit tests cover creating and deleting expenses.

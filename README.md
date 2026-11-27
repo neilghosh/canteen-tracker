@@ -2,14 +2,10 @@
 
 A zero-dependency Node.js workshop project.
 
-Clone the repository and enter its folder.
-Start the app:
-```sh
-npm start
-```
-Open http://localhost:3000. Run the tests with `npm test`.
+See [AGENTS.md](AGENTS.md) for project commands and repository guidance.
 
 Try these workflow prompts in order (from `.agents/prompts/`):
 - `/1-visualize` — understand the app.
+- `/2a-plan-feature` — generate an implementation plan from `requirements.md`.
 - `/2-add-feature` — add workshop features.
 - `/3-test-and-verify` — test and verify them.
